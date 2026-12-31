@@ -3,36 +3,110 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Terms of Service & Privacy Policy</title>
+  <title>MinMin: Terms of Service &amp; Privacy Policy</title>
+  <meta name="description" content="The terms of service and privacy policy for MinMin, the conversation card app.">
+  <meta name="theme-color" content="#230271">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="apple-touch-icon" href="assets/icon.png">
   <style>
-    body { font-family: Arial, sans-serif; margin: 2rem; line-height: 1.6; }
-    h1 { margin-top: 2rem; }
+    @font-face { font-family: Spartan; src: url(assets/spartan.ttf) format("truetype"); font-weight: 700; font-display: swap; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body { margin: 0; background: #f5f1eb; color: #2b2438; font: 400 17px/1.6 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    h1, h2 { font-family: Spartan, sans-serif; font-weight: 700; line-height: 1.15; margin: 0; text-wrap: balance; }
+
+    header { position: relative; overflow: hidden; color: #fff; text-align: center; background: url(assets/stars.svg) center / 1200px 600px, linear-gradient(#230271, #6245a0); }
+    .hero { max-width: 1000px; margin: 0 auto; padding: 36px 24px 0; }
+    .logo { display: block; width: 84px; height: 84px; margin: 0 auto 10px; }
+    h1 { font-size: clamp(40px, 9vw, 60px); }
+    .tagline { max-width: 24em; margin: 10px auto 26px; font-size: clamp(17px, 2.4vw, 20px); text-wrap: balance; }
+    nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    nav a { padding: 13px 24px; border: 1.5px solid rgba(255, 255, 255, .5); border-radius: 18px; background: linear-gradient(135deg, #6245a0, #230271); color: #fff; font-weight: 600; text-decoration: none; }
+    nav a:hover { border-color: #fff; }
+
+    .cards { display: flex; justify-content: center; height: 190px; margin-top: 44px; }
+    .cards img { flex: none; width: 150px; height: 202px; margin: 0 -14px; border-radius: 22px; object-fit: cover; box-shadow: 0 12px 28px rgba(10, 0, 45, .4); }
+    .cards img:nth-child(1) { transform: translateY(34px) rotate(-14deg); }
+    .cards img:nth-child(2) { transform: translateY(10px) rotate(-7deg); }
+    .cards img:nth-child(3) { z-index: 1; }
+    .cards img:nth-child(4) { transform: translateY(10px) rotate(7deg); }
+    .cards img:nth-child(5) { transform: translateY(34px) rotate(14deg); }
+
+    main { max-width: 760px; margin: 0 auto; padding: 40px 20px 24px; }
+    section { scroll-margin-top: 20px; margin-bottom: 28px; padding: 32px 28px; border-radius: 26px; background: #fff; box-shadow: 0 8px 24px rgba(45, 35, 66, .08); }
+    h2 { color: #230271; font-size: 30px; }
+    section p { margin: 14px 0; }
+    .updated { margin: 6px 0 0; color: #6a6078; font-size: 15px; }
+    ul { list-style: none; margin: 18px 0 0; padding: 0; }
+    li { position: relative; padding: 13px 0 13px 34px; }
+    li + li { border-top: 1px solid #eee8f5; }
+    li::before { content: ""; position: absolute; left: 2px; top: 19px; width: 17px; height: 17px; background: var(--star); clip-path: path("M8.500 0c1 5 3.500 7.500 8.500 8.500-5 1-7.500 3.500-8.500 8.500-1-5-3.500-7.500-8.500-8.500 5-1 7.500-3.500 8.500-8.500z"); }
+    #terms { --star: #ff9838; }
+    #privacy { --star: #f0509a; }
+    section a { color: #5b2fb0; font-weight: 600; }
+    a:focus-visible { outline: 3px solid #ff9838; outline-offset: 3px; }
+
+    @media (max-width: 560px) {
+      .hero { padding: 28px 16px 0; }
+      nav { gap: 10px; }
+      nav a { padding: 12px 16px; font-size: 16px; }
+      .cards { height: 150px; margin-top: 36px; }
+      .cards img { width: 112px; height: 151px; margin: 0 -13px; border-radius: 18px; }
+      main { padding: 28px 16px 16px; }
+      section { padding: 26px 20px; }
+      h2 { font-size: 27px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
   </style>
 </head>
 <body>
 
-<h1>Terms of Service</h1>
-<p>Welcome to MinMin! By using this app, you agree to the following terms:</p>
-<ul>
-  <li>The app is provided "as-is" for your personal enjoyment.</li>
-  <li>We do not guarantee any specific results or outcomes from using the app.</li>
-  <li>You agree not to misuse the app or attempt to hack, reverse engineer, or disrupt it.</li>
-  <li>We may update the app or these terms at any time, without prior notice.</li>
-</ul>
+  <header>
+    <div class="hero">
+      <img class="logo" src="assets/logo.webp" alt="" width="84" height="84">
+      <h1>MinMin</h1>
+      <p class="tagline">Meaningful conversation starters for when you want more than small talk.</p>
+      <nav aria-label="On this page">
+        <a href="#terms">Terms of Service</a>
+        <a href="#privacy">Privacy Policy</a>
+      </nav>
+      <div class="cards">
+        <img src="assets/friends.webp" alt="">
+        <img src="assets/reflections.webp" alt="">
+        <img src="assets/couples.webp" alt="">
+        <img src="assets/family.webp" alt="">
+        <img src="assets/fun.webp" alt="">
+      </div>
+    </div>
+  </header>
 
-<h1>Privacy Policy</h1>
-<p>Last updated: 30 December 2026</p>
-<p>Your privacy is important to us. Here’s how MinMin handles information:</p>
-<ul>
-  <li>We do not ask for your real name, email address or an account.</li>
-  <li>Your nickname, favourites and progress are stored on your device and are not sent to us.</li>
-  <li>Purchases are processed by Apple or Google. We never see your payment details.</li>
-  <li>We use <a href="https://www.revenuecat.com/privacy">RevenueCat</a> to manage purchases. It processes your purchase history, a random app user ID and basic device information so we can unlock and restore your decks.</li>
-  <li>Cards are loaded from <a href="https://supabase.com/privacy">Supabase</a>, our hosting provider, which may process technical information such as your IP address.</li>
-  <li>We do not use advertising or analytics trackers.</li>
-  <li>If you have any questions, please contact us through the MinMin listing on the App Store or Google Play.</li>
-</ul>
+  <main>
+    <section id="terms">
+      <h2>Terms of Service</h2>
+        <p>Welcome to MinMin! By using this app, you agree to the following terms:</p>
+        <ul>
+          <li>The app is provided "as-is" for your personal enjoyment.</li>
+          <li>We do not guarantee any specific results or outcomes from using the app.</li>
+          <li>You agree not to misuse the app or attempt to hack, reverse engineer, or disrupt it.</li>
+          <li>We may update the app or these terms at any time, without prior notice.</li>
+        </ul>
+    </section>
 
+    <section id="privacy">
+      <h2>Privacy Policy</h2>
+      <p class="updated">Last updated: 30 December 2026</p>
+        <p>Your privacy is important to us. Here’s how MinMin handles information:</p>
+        <ul>
+          <li>We do not ask for your real name, email address or an account.</li>
+          <li>Your nickname, favourites and progress are stored on your device and are not sent to us.</li>
+          <li>Purchases are processed by Apple or Google. We never see your payment details.</li>
+          <li>We use <a href="https://www.revenuecat.com/privacy">RevenueCat</a> to manage purchases. It processes your purchase history, a random app user ID and basic device information so we can unlock and restore your decks.</li>
+          <li>Cards are loaded from <a href="https://supabase.com/privacy">Supabase</a>, our hosting provider, which may process technical information such as your IP address.</li>
+          <li>We do not use advertising or analytics trackers.</li>
+          <li>If you have any questions, please contact us through the MinMin listing on the App Store or Google Play.</li>
+        </ul>
+    </section>
+  </main>
 
 </body>
 </html>
